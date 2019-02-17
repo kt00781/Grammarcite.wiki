@@ -1,8 +1,7 @@
 Welcome to the Grammarcite wiki!
 
-[python NLTK Tutorial](https://pythonspot.com/category/nltk/)
-
-[data toolkit thing](http://www.nltk.org/data.html)
+- [python NLTK Tutorial](https://pythonspot.com/category/nltk/)
+- [NLTK Reference Book](http://www.nltk.org/book/)
 
 ***
 
