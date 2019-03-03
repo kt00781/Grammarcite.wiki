@@ -1,4 +1,5 @@
 ## Various Tutorial Links
+- [PIP on Mac](https://ahmadawais.com/install-pip-macos-os-x-python/)
 
 - [How to Write a Spell Checker](http://norvig.com/spell-correct.html)
 - [PySpellChecker](https://pypi.org/project/pyspellchecker/)
