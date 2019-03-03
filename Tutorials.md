@@ -1,4 +1,5 @@
 ## Various Tutorial Links
+- [File Objects](https://youtu.be/Uh2ebFW8OYM)
 - [Read-Write files](https://youtu.be/YV6qm6erphk)
 - [PIP on Mac](https://ahmadawais.com/install-pip-macos-os-x-python/)
 
