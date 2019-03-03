@@ -1,0 +1,1 @@
+https://pyspellchecker.readthedocs.io/en/latest/
