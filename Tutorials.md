@@ -1,5 +1,5 @@
 ## Various Tutorial Links
-- [Read-Write files](https://youtu.be/
+- [Read-Write files](https://youtu.be/)
 - [PIP on Mac](https://ahmadawais.com/install-pip-macos-os-x-python/)
 
 - [How to Write a Spell Checker](http://norvig.com/spell-correct.html)
