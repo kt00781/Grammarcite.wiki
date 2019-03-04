@@ -1,4 +1,4 @@
-## Apple Mac
+## MacOS
 - Open a terminal window, type `python --version` to verify python is installed correctly.  If not, you'll need to install python.  I recommend v3.7, but 3.6 will be okay.  If possible, use 32 bit since NLTK and PyEnchant are 32 bit.
 
 - [PyLadies Blog](http://www.pyladies.com/blog/Get-Your-Mac-Ready-for-Python-Programming/) looks like a good resource to follow to get a Mac ready for Python programming, however, I'm not familiar with XCode (takes up 2 Gb) and VS Code may be a better lightweight option, so consider skipping Step 1 on PyLadies Blog.  If you decide to use XCode, check out [this](https://medium.com/sourleangchhean/using-xcode-to-execute-pythons-code-98be65c1ea8a).  Other steps on the blog to follow besides Homebrew and Python:
