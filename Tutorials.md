@@ -1,4 +1,11 @@
+## Flask Webapp Tutorial - configure your project
+By the end you should be able to plug in your spell checker app to submit text for spell checking
+
+[Flask Tutorial](http://flask.pocoo.org/docs/1.0/tutorial/)
+
+
 ## Various Tutorial Links
+
 - [File Objects](https://youtu.be/Uh2ebFW8OYM)
 - [Read-Write files](https://youtu.be/YV6qm6erphk)
 - [PIP on Mac](https://ahmadawais.com/install-pip-macos-os-x-python/)
