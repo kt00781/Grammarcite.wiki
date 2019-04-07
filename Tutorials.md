@@ -4,7 +4,7 @@ By the end you should be able to plug in your spell checker app to submit text f
 [Flask Tutorial](http://flask.pocoo.org/docs/1.0/tutorial/)
 
 
-## Various Tutorial Links
+## Various Python Tutorial Links
 
 - [File Objects](https://youtu.be/Uh2ebFW8OYM)
 - [Read-Write files](https://youtu.be/YV6qm6erphk)
